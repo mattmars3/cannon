@@ -3,7 +3,7 @@ use std::{
     path::{Path, PathBuf},
 };
 
-pub const MAX_UPLOAD_BYTES: u64 = 2 << 32; // 4 GiB
+pub const MAX_UPLOAD_BYTES: u64 = 2 << 32; // 8 GiB
 pub const DELETE_ON_DOWNLOAD_QUERY_PARAM_NAME: &'static str = "deleteOnDownload";
 pub const FILENAME_QUERY_PARAM_NAME: &'static str = "filename";
 // pub const UUID_QUERY_PARAM_NAME: &'static str = "uuid";

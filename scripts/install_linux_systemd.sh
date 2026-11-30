@@ -27,9 +27,9 @@ ENV_FILE="$CONFIG_DIR/$APP.env"
 UNIT_FILE="/etc/systemd/system/$APP.service"
 DESCRIPTION="Fire off your files with this file cannon"
 
-BIND_ADDRESS="0.0.0.0"
+BIND_ADDRESS="127.0.0.1" # only bind loopback, use a reverse proxy for TLS
 PORT="2112"
-API_KEY=""                       # empty: generate one if ENV_FILE is missing
+API_KEY=""
 
 # --------------------------------------------------------------------------
 

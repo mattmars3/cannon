@@ -23,11 +23,20 @@ To run the server, you **MUST** specify the `CANNON_API_KEY` environment variabl
 it is recommended to use 
 
 ## TODO:
-- [ ] Confirm it compiles on OpenBSD
-- [ ] Improve error handling and user interface
-- [ ] Allow arbitrary file upload via piping (generates text file)
-- [ ] Improve documentation and write tests
+### Features
+- [ ] Allow text upload (via piping), creating pastebin interface
 - [ ] File expiration
-- [ ] Systemd, openrc, and shell startup scripts
+- [ ] Delete on download
+
+### Code Quality
+- [ ] Improve error handling and user interface
 - [ ] Constant-time password comparison with `subtle`
-- [ ] Password files instead of plaintext stored in environment
+- [ ] Password files instead of environment variable API key
+- [ ] Improve documentation and write tests
+
+### Packaging
+- [ ] Package for Debian
+- [ ] Package for Gentoo
+- [ ] Package for Arch
+- [ ] Package for Fedora
+- [ ] Package for OpenBSD
