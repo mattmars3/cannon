@@ -5,7 +5,13 @@ Shoot off files for others to download. Quite primitive, but powerful. Like a bi
 
 ## Installation
 *Install Dependencies*
-Must have `Cargo`/`Rust` installed.
+Must have `Cargo`/`Rust`, and `sqlite3` installed.
+
+On Debian:
+```sh
+sudo apt-get update
+sudo apt-get install -y build-essential pkg-config libsqlite3-dev
+```
 
 ## Setup
 ### Client

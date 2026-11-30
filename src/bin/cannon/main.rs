@@ -1,6 +1,6 @@
 use clap::Parser;
 use reqwest::Url;
-use std::{error::Error, process::exit};
+use std::{error::Error, process::exit, time::Duration};
 use tokio_util::io::ReaderStream;
 
 use crate::options::OptionsError;
@@ -36,7 +36,11 @@ async fn main() -> Result<(), Box<dyn Error>> {
     let file = tokio::fs::File::open(&options.upload_file_path).await?;
     let body = reqwest::Body::wrap_stream(ReaderStream::new(file));
 
-    let response = reqwest::Client::new()
+    let client = reqwest::Client::builder()
+        .connect_timeout(Duration::from_secs(10))
+        .build()?;
+
+    let response = client
         .put(&options.server)
         .bearer_auth(&options.api_key)
         .query(&[("filename", &options.upload_file_name)])

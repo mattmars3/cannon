@@ -1,7 +1,7 @@
 use clap::Parser;
 use std::path::PathBuf;
 
-const SERVER_ENV_VARNAME: &'static str = "CANNON_SERVER_URL";
+const SERVER_ENV_VARNAME: &'static str = "CANNON_SERVER";
 const API_KEY_ENV_VARNAME: &'static str = "CANNON_API_KEY";
 
 pub enum OptionsError {

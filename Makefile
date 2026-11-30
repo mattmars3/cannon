@@ -1,5 +1,7 @@
 .PHONY: build
 
+# TODO: add a build-client, build-server, install-client, and install-server
+
 build:
 	cargo build --release --bins
 
