@@ -6,7 +6,6 @@ use axum::{
     response::{IntoResponse, Response},
     routing::{get, put},
 };
-use cannon::*;
 use futures_util::TryStreamExt;
 use percent_encoding::{NON_ALPHANUMERIC, utf8_percent_encode};
 use rusqlite::{Connection, OptionalExtension};
@@ -22,6 +21,9 @@ use tokio::{
 };
 use tokio_util::io::{ReaderStream, StreamReader};
 use uuid::Uuid;
+
+mod options;
+use options::*;
 
 type UploadResult<T> = Result<T, (StatusCode, &'static str)>;
 

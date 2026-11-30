@@ -6,7 +6,7 @@ use std::{
 pub const MAX_UPLOAD_BYTES: u64 = 2 << 32; // 4 GiB
 pub const DELETE_ON_DOWNLOAD_QUERY_PARAM_NAME: &'static str = "deleteOnDownload";
 pub const FILENAME_QUERY_PARAM_NAME: &'static str = "filename";
-pub const UUID_QUERY_PARAM_NAME: &'static str = "uuid";
+// pub const UUID_QUERY_PARAM_NAME: &'static str = "uuid";
 pub const DELETE_ON_DOWNLOAD_DEFAULT: bool = false;
 
 pub const CANNON_DB_FILE_NAME: &str = "cannon.db";
