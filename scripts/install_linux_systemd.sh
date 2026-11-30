@@ -4,7 +4,6 @@
 #
 # Change the defaults below if you need to, then run one of:
 #   sudo ./scripts/install_linux.sh
-#   doas ./scripts/install_linux.sh
 
 set -eu
 
@@ -29,7 +28,7 @@ UNIT_FILE="/etc/systemd/system/$APP.service"
 DESCRIPTION="Fire off your files with this file cannon"
 
 BIND_ADDRESS="0.0.0.0"
-PORT="3000"
+PORT="2112"
 API_KEY=""                       # empty: generate one if ENV_FILE is missing
 
 # --------------------------------------------------------------------------

@@ -4,7 +4,7 @@ build:
 	cargo build --release --bins
 
 install:
-	cargo install --path . --bins
+	sudo ./scripts/install_linux_systemd.sh
 
 clean:
 	rm -r target
